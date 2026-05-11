@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+ENV/
+.venv
+
+# Env файлы
+.env
+.env.local
+
+# Логи
+*.log
+
+# База данных
+*.db
+*.sqlite
+
+# IDE
+.vscode/
+.idea/
